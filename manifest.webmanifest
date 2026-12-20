@@ -1,0 +1,32 @@
+{
+  "name": "ORDOBOX Inventory",
+  "short_name": "ORDOBOX",
+  "description": "View and update ORDOBOX stock while packing orders.",
+  "start_url": "/ordobox-inv-8f4k9m2x7p3q6w1r5n8t/",
+  "scope": "/ordobox-inv-8f4k9m2x7p3q6w1r5n8t/",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "background_color": "#F7F3EA",
+  "theme_color": "#A83B20",
+  "lang": "en",
+  "icons": [
+    {
+      "src": "/ordobox-inv-8f4k9m2x7p3q6w1r5n8t/icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/ordobox-inv-8f4k9m2x7p3q6w1r5n8t/icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/ordobox-inv-8f4k9m2x7p3q6w1r5n8t/icons/icon-512-maskable.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}

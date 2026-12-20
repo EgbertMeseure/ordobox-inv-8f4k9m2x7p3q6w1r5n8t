@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Generator: visioncortex VTracer 0.6.12 -->
+<svg style="background:transparent" version="1.1" xmlns="http://www.w3.org/2000/svg" width="640" height="1419">
+
+<path d="M0,0 L13,0 L23,4 L47,18 L75,34 L99,48 L125,63 L151,78 L177,93 L203,108 L229,123 L255,138 L263,144 L265,146 L264,153 L259,157 L233,172 L207,187 L181,202 L155,217 L131,231 L103,247 L79,261 L53,276 L27,291 L15,297 L10,298 L2,298 L-7,295 L-25,285 L-49,271 L-75,256 L-101,241 L-127,226 L-153,211 L-179,196 L-205,181 L-231,166 L-248,156 L-252,152 L-252,146 L-247,141 L-223,127 L-197,112 L-171,97 L-145,82 L-119,67 L-93,52 L-67,37 L-41,22 L-17,8 L-4,1 Z M5,10 L-21,25 L-47,40 L-73,55 L-99,70 L-125,85 L-151,100 L-177,115 L-203,130 L-229,145 L-233,148 L-233,150 L-207,165 L-181,180 L-155,195 L-129,210 L-103,225 L-77,240 L-51,255 L-27,269 L1,285 L7,288 L33,273 L57,259 L85,243 L109,229 L135,214 L161,199 L187,184 L213,169 L239,154 L246,149 L242,145 L224,135 L200,121 L172,105 L148,91 L122,76 L96,61 L70,46 L44,31 L18,16 L8,10 Z " fill="none" stroke="#000000" stroke-width="7.559" transform="translate(313,56)"/>
+<path d="M0,0 L10,5 L34,19 L60,34 L86,49 L112,64 L138,79 L164,94 L190,109 L216,124 L237,136 L234,139 L206,155 L182,169 L156,184 L155,184 L154,170 L128,155 L102,140 L83,129 L84,213 L94,219 L90,222 L64,237 L40,251 L12,267 L2,273 L0,273 Z " fill="none" stroke="#000000" stroke-width="7.559" transform="translate(320,68)"/>
+<path d="M0,0 L1,0 L1,273 L-5,271 L-29,257 L-55,242 L-81,227 L-107,212 L-133,197 L-159,182 L-183,168 L-211,152 L-235,138 L-236,136 L-208,120 L-182,105 L-156,90 L-132,76 L-104,60 L-80,46 L-54,31 L-28,16 L-2,1 Z " fill="none" stroke="#000000" stroke-width="7.559" transform="translate(318,68)"/>
+<path d="M0,0 L5,3 L18,15 L18,69 L2,78 L0,78 Z " fill="none" stroke="#000000" stroke-width="7.559" transform="translate(404,200)"/>
+<path d="M0,0 L5,2 L30,16 L47,26 L61,34 L58,37 L46,31 L29,21 L12,11 L0,1 Z " fill="none" stroke="#000000" stroke-width="7.559" transform="translate(412,204)"/>
+<path d="M0,0 L4,3 L4,1007 L0,1004 Z " fill="none" stroke="#000000" stroke-width="7.559" transform="translate(61,210)"/>
+<path d="M0,0 L1,0 L1,1003 L-3,1007 L-3,3 Z " fill="none" stroke="#000000" stroke-width="7.559" transform="translate(577,210)"/>
+<path d="M0,0 L5,2 L33,18 L59,33 L85,48 L111,63 L137,78 L161,92 L189,108 L213,122 L237,136 L237,1140 L232,1138 L207,1124 L190,1114 L164,1099 L138,1084 L112,1069 L86,1054 L60,1039 L36,1025 L8,1009 L0,1004 Z " fill="none" stroke="#000000" stroke-width="7.559" transform="translate(67,215)"/>
+<path d="M0,0 L2,0 L2,1004 L-24,1019 L-50,1034 L-76,1049 L-102,1064 L-128,1079 L-154,1094 L-178,1108 L-206,1124 L-230,1138 L-236,1141 L-236,136 L-211,122 L-187,108 L-159,92 L-135,78 L-109,63 L-83,48 L-57,33 L-31,18 L-5,3 Z " fill="none" stroke="#000000" stroke-width="7.559" transform="translate(570,215)"/>
+<path d="M0,0 L12,6 L29,16 L46,26 L46,40 L20,55 L13,59 L8,57 L0,52 Z " fill="none" stroke="#000000" stroke-width="7.559" transform="translate(423,216)"/>
+<path d="M0,0 L1,0 L1,13 L-3,15 L-3,2 Z " fill="none" stroke="#000000" stroke-width="7.559" transform="translate(473,240)"/>
+<path d="M0,0 L5,1 L12,5 L12,7 L-4,16 L-8,15 L-15,11 L-14,8 Z " fill="none" stroke="#000000" stroke-width="7.559" transform="translate(421,270)"/>
+<path d="M0,0 L7,2 L20,2 L27,0 L27,1005 L17,1008 L9,1008 L0,1005 Z " fill="none" stroke="#000000" stroke-width="7.559" transform="translate(306,352)"/>
+</svg>
