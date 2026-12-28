@@ -1,5 +1,5 @@
 const BASE = '/ordobox-inv-8f4k9m2x7p3q6w1r5n8t';
-const CACHE = 'ordobox-inventory-v9';
+const CACHE = 'ordobox-inventory-v10';
 const PRECACHE = [
   `${BASE}/`,
   `${BASE}/index.html`,
